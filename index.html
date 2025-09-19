@@ -10,47 +10,86 @@
 
     <header class="container-fluid header">
         <h1>BIENVENIDO</h1>
-        <img src="/images/Earth_Minimalistic.png" alt="" class="img__inicial">
+        <img src="/images/Logo.png" alt="" class="img__inicial">
         <h2>¡NOS ALEGRA QUE QUIERAS AYUDAR!</h2>
     </header>
 
     <nav>
-        <ul>
-            <li><a href="">INICIO</a></li>
-            <li><a href="">INFORMACION</a></li>
-            <li><a href="">CONSEJOS</a></li>
-            <li><a href="">GALERIA</a></li>
-            <li><a href="">CONTACTOS</a></li>
+        <button class="nav__burger" aria-label="Abrir menú">☰</button> <!-- Boton de hamburguesa -->
+        <ul class="nav__menu">
+            <li><a href="#">INICIO</a></li>
+            <li><a href="#">INFORMACION</a></li>
+            <li><a href="#">CONSEJOS</a></li>
+            <li><a href="#">GALERIA</a></li>
+            <li><a href="#">CONTACTOS</a></li>
         </ul>
         <div>
-            <img src="/images/Earth_Minimalistic.png" alt="" class="img__nav">
+            <img src="/images/Logo.png" alt="" class="img__nav">
         </div>
     </nav>
 
-    <section class="hero">
+    <section class="hero .container-fluid">
         <div>
-            <img src="" alt="" class="img__hero">
+            <img src="/images/Cuidemos_el_planeta.png" alt="" class="img__hero">
         </div>
-        <p>CUIDEMOS EL PLANETA</p>
+        <p class="p1">CUIDEMOS EL PLANETA</p>
         <div>
             <button class="button__hero">INFOMRACION</button>
         </div>
     </section>
 
     <section class="section__1">
-        <div>
-            <img src="" alt="" class="img__1">
+        <div class="reciclar">
+            <img src="/images/Reciclar.png" alt="" class="img__1">
             <p>RECICLAR</p>
         </div>
-        <div>
-            <img src="" alt="" class="img__1">
+        <div class="brote">
+            <img src="/images/Brote.png" alt="" class="img__1">
             <p>PLANTAR</p>
         </div>
-        <div>
-            <img src="" alt="" class="img__1">
+        <div class="gota">
+            <img src="/images/Gota.png" alt="" class="img__1">
             <p>CUIDAR EL AGUA</p>
         </div>
     </section>
+
+    <!-- Carousel para responsive -->
+
+    <div id="carouselExampleCaptions" class="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="/images/Reciclar.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-sm-block">
+        <p>RECICLAR</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="/images/Brote.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-sm-block">
+        <p>PLANTAR</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="/images/Gota.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-sm-block">
+        <p>CUIDAR EL AGUA</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Anterior</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Siguiente</span>
+  </button>
+        </div>
 
     <section class="section__2">
         <div>
@@ -80,6 +119,19 @@
     <!--Scripts-->
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const burger = document.querySelector(".nav__burger");
+    const menu = document.querySelector(".nav__menu");
+
+    burger.addEventListener("click", () => {
+      menu.classList.toggle("show");
+    });
+  });
+</script>
+
+
 
 
   </body>

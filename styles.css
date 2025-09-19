@@ -5,16 +5,242 @@
 }
 
 header {
-    background-image: url(/images/Medioambiente.jpg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative; /* Se convierte en referencia para los hijos */
+    background-image: url(/images/Medioambiente.jpg); /* Imagen de fondo */
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 40vh;
+    height: 40vh; /* Diseño medio responsive para el 40% de la pantalla */
     color: white;
+    border: 1px solid slategray;
+}
+
+header::before{ /* Capa invisible para oscurecer la imagen */
+    content: ""; /* Bloque invisible */
+    position: absolute; /* Estiro para cubrir el header */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Fondo negro semitransparente */
+}
+
+header * {
+    position: relative;
+    z-index: 1; /* Hago que se ponga encima de la imagen */
+    color: white; 
+}
+
+header .img__inicial {
+    height: 20vh;
+    max-width: 80%;
+}
+
+/* NAV */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 2rem;
+    background-color: #4E5D4E;
+    border: 1px solid slategray;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+nav a:hover{
+    color: #4CAF50;
+    cursor: pointer;
+}
+
+nav a:active{
+    color: #388E3C;
+}
+
+nav .img__nav{
+    height: 35px;
+    width: auto;
+    margin: 0;
+}
+
+.nav__burger { /* Boton de hamburguesa */
+    display: none; /* Lo pone como por default en desaparecido */
+    font-size: 24px;
+    background: none; /* Saco los bordes */
+    border: none;
+    color: white;
+    cursor: pointer; 
+    z-index: 1000;
+}
+
+/* HERO */
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid slategray;
+}
+
+section .img__hero{
+    margin-top: 15px;
+    margin-bottom: 10px;
+    height: 300px;
+}
+
+.hero p{
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.hero button{
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 5px;
+    border: 2px solid #4CAF50;
+    padding: 10px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.button__hero:hover{
+    background-color: #3a943d;
+}
+
+.button__hero:active{
+    background-color: #327c36;
+}
+
+/* Section__1 */
+
+.section__1{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.section__1 p{
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+.section__1 img{
+    height: 250px;
+}
+
+/* Carousel */
+
+.carousel{
+    display: none;
 }
 
 
 
-header h1{
+
+
+
+
+
+
+
+/* Medias */
+
+@media (max-width: 800px) {
+    .nav__menu{
+        display: none; /* Desaparezco al menu con tamaños menores a 750px */
+        flex-direction: column; /* Pero cuando se muestres aparecen uno debajo del otro */
+        background-color: #4E5D4E;
+        position: absolute; /* Hace que lo que se muestre flote por encima de la pagina */
+        top: 60px; /* Lo alejo del nav */
+        right: 20px;  /* Lo alineo a la derecha */
+        padding: 10px; /* Espacio interno */
+        border-radius: 5px;
+    }
+
+    .nav__menu:show{ /* Muestro el menu */
+        display: flex; /* Aparece en pantalla */   
+    }
+
+    .nav__burger{
+        display: block; /* Aparece el boton */
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    .section__1{
+        display: none;
+    }
+
+    .carousel{
+        display: block;
+    }
+
+    .carousel p{
+        color: black;
+        font-size: 30px;
+        font-weight: 500;
+        text-decoration: underline;
+    }
+
+    .carousel img{
+        max-width: 90%;
+        height: 600px;
+        margin: 20 auto; /* Centro el contenido y le agrego 20px de margen superior e inferior */
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* Le agrego una sombra al conjunto */
+        border-radius: 8px;
+    }
+
+.carousel-control-prev-icon, .carousel-control-next-icon {
+  background-color: #4E5D4E; /* Le cambio el colo a las flechas */
+  border-radius: 50%;       
+}
+
+.carousel-control-prev-icon:hover, .carousel-control-next-icon:hover {
+  transform: scale(1.1); /* Lo agrando un 50% */
+  transition: all 0.3s ease; /* Aplico a todo lo que transforme, por 3 milisegundos, hace una animacion */
+}
+
+ .carousel-indicators [data-bs-target] {
+
+  background-color: #4E5D4E; /* verde oscuro */
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+
+
+
+
 
 }
+
+
+
