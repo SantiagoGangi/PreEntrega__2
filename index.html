@@ -8,53 +8,81 @@
   </head>
   <body>
 
-    <header class="container-fluid header">
-        <h1>BIENVENIDO</h1>
-        <img src="/images/Logo.png" alt="" class="img__inicial">
-        <h2>¡NOS ALEGRA QUE QUIERAS AYUDAR!</h2>
-    </header>
+    <!-- Header -->
+  
+<header class="container-fluid header">
+  <h1>BIENVENIDO</h1>
+  <img src="/images/Logo.png" alt="" class="img__inicial">
+  <h2>¡NOS ALEGRA QUE QUIERAS AYUDAR!</h2>
+</header>
 
-    <nav>
-        <button class="nav__burger" aria-label="Abrir menú">☰</button> <!-- Boton de hamburguesa -->
-        <ul class="nav__menu">
-            <li><a href="#">INICIO</a></li>
-            <li><a href="#">INFORMACION</a></li>
-            <li><a href="#">CONSEJOS</a></li>
-            <li><a href="#">GALERIA</a></li>
-            <li><a href="#">CONTACTOS</a></li>
-        </ul>
-        <div>
-            <img src="/images/Logo.png" alt="" class="img__nav">
-        </div>
-    </nav>
+<!-- Nav -->
 
-    <section class="hero .container-fluid">
-        <div>
-            <img src="/images/Cuidemos_el_planeta.png" alt="" class="img__hero">
-        </div>
-        <p class="p1">CUIDEMOS EL PLANETA</p>
-        <div>
-            <button class="button__hero">INFOMRACION</button>
-        </div>
-    </section>
 
-    <section class="section__1">
-        <div class="reciclar">
-            <img src="/images/Reciclar.png" alt="" class="img__1">
-            <p>RECICLAR</p>
-        </div>
-        <div class="brote">
-            <img src="/images/Brote.png" alt="" class="img__1">
-            <p>PLANTAR</p>
-        </div>
-        <div class="gota">
-            <img src="/images/Gota.png" alt="" class="img__1">
-            <p>CUIDAR EL AGUA</p>
-        </div>
-    </section>
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+  <div class="container-fluid">
 
+    <!-- Menú -->
+    <div class="collapse navbar-collapse" id="opciones">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#">INICIO</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">INFORMACION</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">CONSEJOS</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">GALERIA</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">CONTACTOS</a></li>
+      </ul>
+    </div>
+
+    <!-- Logo -->
+    <div class="d-none d-lg-block ms-auto">
+      <img src="/images/Logo.png" alt="Logo" class="img__nav ms-3">
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#opciones" aria-controls="opciones" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+  </div>
+</nav>
+
+
+    <!-- Hero -->
+  
+<section class="hero .container-fluid">
+  <div>
+    <img src="/images/Cuidemos_el_planeta.png" alt="" class="img__hero">
+  </div>
+    <p class="p1">CUIDEMOS EL PLANETA</p>
+    
+  <div>
+    <button class="button__hero">INFORMACIÓN</button>
+  </div>
+</section>
+<div class="separador"></div>
+
+    <!-- Section 1 -->
+
+<section class="section__1">
+  <div class="reciclar">
+    <img src="/images/Reciclar.png" alt="" class="img__1">
+    <p>RECICLAR</p>
+  </div>
+  <div class="brote">
+    <img src="/images/Brote.png" alt="" class="img__1">
+    <p>PLANTAR</p>
+  </div>
+  <div class="gota">
+    <img src="/images/Gota.png" alt="" class="img__1">
+    <p>CUIDAR EL AGUA</p>
+  </div>
+</section>
+
+  
     <!-- Carousel para responsive -->
 
+
+  
     <div id="carouselExampleCaptions" class="carousel">
   <div class="carousel-indicators">
     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -90,26 +118,37 @@
     <span class="visually-hidden">Siguiente</span>
   </button>
         </div>
+<div class="separador"></div>
 
-    <section class="section__2">
-        <div>
-            <img src="" alt="" class="img__2">
-        </div>
-        <div class="card text-bg-success mb-3" style="max-width: 18rem;">
-            <div class="card-header">Carta Informativa</di>
-            <div class="card-body">
-    <h5 class="card-title">¿PORQUE IMPORTA?</h5>
-    <p class="card-text">texto</p>
-            </div>
-            </div>
-    </section>
 
-    <footer class="footer">
-        <p class="text">"CUIDEMOS EL PLANETA, ES EL UNICO QUE TENEMOS</p>
-        <p class="phone">📞 xx xxxx-xxxx</p>
-        <img src="" alt="" class="img__footer">
-    </footer>
+    <!-- Section 2 -->
 
+<section class="section__2">
+  <div class="contenedor__img">
+    <img src="/images/Vida_Silvestre.png" alt="" class="img__2">
+  </div>
+  <div class="card text-bg-success mb-3" style="max-width: 18rem;">
+    <div class="card-body">
+      <h5 class="card-title">¿PORQUE IMPORTA?</h5>
+      <p class="card-text">Imaginá un mundo sin árboles, sin ríos limpios ni animales libres.
+Lo que hagamos hoy puede cambiar el futuro de millones de vidas, incluida la nuestra.</p>
+    </div>
+  </div>
+</section>
+
+<div class="separador"></div>
+
+    <!-- Footer -->
+
+<footer>
+  <p>© 2025 Cuidemos el Planeta 🌍</p>
+  <p>
+    <a href="#reciclar">Reciclar</a> | 
+    <a href="#plantar">Plantar</a> | 
+    <a href="#agua">Cuidar el agua</a>
+  </p>
+  <p>📞 11 1234-5679 | ✉ contacto@cuidemos.com</p>
+</footer>
 
 
 
@@ -120,18 +159,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 
-    <script>
-  document.addEventListener("DOMContentLoaded", () => {
-    const burger = document.querySelector(".nav__burger");
-    const menu = document.querySelector(".nav__menu");
-
-    burger.addEventListener("click", () => {
-      menu.classList.toggle("show");
-    });
-  });
 </script>
-
-
 
 
   </body>

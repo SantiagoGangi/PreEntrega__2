@@ -17,7 +17,6 @@ header {
     background-size: cover;
     height: 40vh; /* Diseño medio responsive para el 40% de la pantalla */
     color: white;
-    border: 1px solid slategray;
 }
 
 header::before{ /* Capa invisible para oscurecer la imagen */
@@ -42,55 +41,34 @@ header .img__inicial {
 }
 
 /* NAV */
-
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0.5rem 2rem;
-    background-color: #4E5D4E;
-    border: 1px solid slategray;
+/* Navbar general */
+.custom-navbar {
+  background-color: #4E5D4E;       /* verde */
 }
 
-nav ul{
-    display: flex;
-    list-style: none;
-    gap: 2rem;
-    margin: 0;
-    padding: 0;
-
+/* Links */
+.custom-navbar .nav-link {
+  color: white !important;        /* siempre blanco */
+  font-weight: bold;
 }
 
-nav a{
-    text-decoration: none;
-    color: white;
-    font-weight: 500;
-    font-size: 1rem;
+/* Hover */
+.custom-navbar .nav-link:hover {
+  color: #90EE90 !important;      /* dorado */
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  font-weight: bold;
 }
 
-nav a:hover{
-    color: #4CAF50;
-    cursor: pointer;
+/* Active (click y selección) */
+.custom-navbar .nav-link:active {
+  color: #6aaa6a !important;      /* verde clarito */
+  font-weight: bold;
 }
 
-nav a:active{
-    color: #388E3C;
-}
-
-nav .img__nav{
-    height: 35px;
-    width: auto;
-    margin: 0;
-}
-
-.nav__burger { /* Boton de hamburguesa */
-    display: none; /* Lo pone como por default en desaparecido */
-    font-size: 24px;
-    background: none; /* Saco los bordes */
-    border: none;
-    color: white;
-    cursor: pointer; 
-    z-index: 1000;
+.img__nav {
+    height: 48px;
+    margin-right: 5px;
 }
 
 /* HERO */
@@ -100,7 +78,6 @@ nav .img__nav{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    border: 1px solid slategray;
 }
 
 section .img__hero{
@@ -161,7 +138,77 @@ section .img__hero{
     display: none;
 }
 
+/* Section 2 */
 
+.section__2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.section__2 .card{
+    background: #4caf50;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 300px;
+    height: 300px;
+    margin: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+
+.section__2 .img__2{
+    max-width: 300px;
+    height: 300px;
+    margin: 20px;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.img__2:hover {
+transform: scale(1.05);
+}
+
+/* Footer */
+
+footer {
+  background: #2e7d32;  /* verde natural */
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #a5d6a7; /* verde claro */
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+footer a:hover {
+  color: #ffffff;
+}
+
+/* Separador de partes */
+
+.separador {
+  width: 100px;
+  height: 3px;
+  margin: 30px auto;
+  border-radius: 2px;
+  background: linear-gradient(to right, #66bb6a, #43a047);
+}
 
 
 
@@ -173,26 +220,6 @@ section .img__hero{
 /* Medias */
 
 @media (max-width: 800px) {
-    .nav__menu{
-        display: none; /* Desaparezco al menu con tamaños menores a 750px */
-        flex-direction: column; /* Pero cuando se muestres aparecen uno debajo del otro */
-        background-color: #4E5D4E;
-        position: absolute; /* Hace que lo que se muestre flote por encima de la pagina */
-        top: 60px; /* Lo alejo del nav */
-        right: 20px;  /* Lo alineo a la derecha */
-        padding: 10px; /* Espacio interno */
-        border-radius: 5px;
-    }
-
-    .nav__menu:show{ /* Muestro el menu */
-        display: flex; /* Aparece en pantalla */   
-    }
-
-    .nav__burger{
-        display: block; /* Aparece el boton */
-        font-size: 24px;
-        cursor: pointer;
-    }
 
     .section__1{
         display: none;
@@ -200,6 +227,7 @@ section .img__hero{
 
     .carousel{
         display: block;
+        border-bottom: 1px solid slategray;
     }
 
     .carousel p{
