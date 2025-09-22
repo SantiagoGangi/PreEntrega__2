@@ -111,6 +111,11 @@ section .img__hero{
     background-color: #327c36;
 }
 
+.hero button a{
+  color: white;
+  text-decoration: none;
+}
+
 /* Section__1 */
 
 .section__1{
@@ -148,7 +153,7 @@ section .img__hero{
     flex-wrap: wrap;
 }
 
-.section__2 .card{
+.section__2 .card__1{
     background: #4caf50;
     color: white;
     padding: 20px;
@@ -160,7 +165,16 @@ section .img__hero{
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.card:hover {
+.card-title {
+  font-size: 22px !important;
+}
+
+.card-text {
+  color: white !important;
+  font-size: 18px !important;
+}
+
+.card__1:hover {
     transform: translateY(-8px);
     box-shadow: 0 8px 16px rgba(0,0,0,0.3);
 }
@@ -214,7 +228,7 @@ footer a:hover {
 
 .informacion {
   text-align: center;
-  padding: 60px 20px;
+  padding: 20px 20px 0px 20px;
   background: #fff;
 }
 
@@ -252,6 +266,7 @@ footer a:hover {
 }
 
 .card:hover {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
   transform: translateY(-5px);
 }
 
@@ -287,7 +302,6 @@ footer a:hover {
     border: 2px solid #4CAF50;
     padding: 10px;
     cursor: pointer;
-    margin-bottom: 15px;
     font-size: 24px;
     text-decoration: none;
 }
@@ -302,8 +316,184 @@ footer a:hover {
 
 
 
+/* Pages: Consejos */
+
+.consejos {
+  text-align: center;
+  padding: 20px 20px 0px 20px;
+  background: #fff;
+}
+
+.consejos h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #1b4332;
+}
+
+.consejos .intro {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.info-cards{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.red__card{
+  background: #c0392b;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  min-height: 320px;
+}
+
+.red__card:hover {
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.7);
+  transform: translateY(-5px);
+}
+
+.red__card h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.red__card p {
+  font-size: 1.05rem;
+  color: #fff;
+  line-height: 1.5;
+}
+
+.green__card{
+  background: #27ae60;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  min-height: 320px;
+}
+
+.green__card:hover {
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.7);
+  transform: translateY(-5px);
+}
+
+.green__card h3 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.green__card p {
+  font-size: 1.05rem;
+  color: #fff;
+  line-height: 1.5;
+} 
+
+.texto {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-top: 40px;
+}
+
+i {
+  font-size: 2.5rem; 
+  color: white; 
+  margin-top: 10px;
+}
 
 
+/* Pages: Galeria */
+
+.galeria {
+  text-align: center;
+  padding: 20px 20px 0px 20px;
+  background: #fff;
+}
+
+.galeria h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #1b4332;
+}
+
+.galeria .intro {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* Section 1 */
+
+.first__carousel {
+  text-align: center;
+  padding: 20px 20px 0px 20px;
+  background: #fff;
+}
+
+.first__carousel h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #1b4332;
+}
+
+.first__carousel p {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.galeria__carousel {
+  display: block !important;
+  margin: 0 auto;
+  width: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.galeria__carousel__2 {
+  display: block !important;
+  margin: 0 auto;
+  width: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Reflexion */
+
+.reflexion {
+  text-align: center;
+  padding: 20px 20px 0px 20px;
+  background: #fff;
+}
+
+.reflexion h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #1b4332;
+}
+
+.reflexion .intro {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  font-size: 1.1rem;
+  color: #333;
+}
 
 
 
@@ -335,30 +525,37 @@ footer a:hover {
         border-radius: 8px;
     }
 
-.carousel-control-prev-icon, .carousel-control-next-icon {
-  background-color: #4E5D4E; /* Le cambio el colo a las flechas */
-  border-radius: 50%;       
+    .carousel-control-prev-icon, .carousel-control-next-icon {
+        background-color: #4E5D4E; /* Le cambio el colo a las flechas */
+        border-radius: 50%;       
+    }
+
+    .carousel-control-prev-icon:hover, .carousel-control-next-icon:hover {
+        transform: scale(1.1); /* Lo agrando un 50% */
+        transition: all 0.3s ease; /* Aplico a todo lo que transforme, por 3 milisegundos, hace una animacion */
+    }
+
+    .carousel-indicators [data-bs-target] {
+        background-color: #4E5D4E; /* verde oscuro */
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+    }
+
+    .card {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  }
+
+  .red__card {
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.7);
+  }
+
+  .green__card {
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.7);
+  }
 }
 
-.carousel-control-prev-icon:hover, .carousel-control-next-icon:hover {
-  transform: scale(1.1); /* Lo agrando un 50% */
-  transition: all 0.3s ease; /* Aplico a todo lo que transforme, por 3 milisegundos, hace una animacion */
-}
 
- .carousel-indicators [data-bs-target] {
-
-  background-color: #4E5D4E; /* verde oscuro */
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-}
-
-
-
-
-
-
-}
 
 
 

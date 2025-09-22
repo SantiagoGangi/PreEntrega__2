@@ -1,11 +1,146 @@
-<!DOCTYPE html>
-<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cuidado Ambiental</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+
+    <!-- Header -->
+  
+<header class="container-fluid header" id="header">
+  <h1>BIENVENIDO</h1>
+  <img src="/images/index/Logo.png" alt="" class="img__inicial">
+  <h2>¡NOS ALEGRA QUE QUIERAS AYUDAR!</h2>
+</header>
+
+<!-- Nav -->
+
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+  <div class="container-fluid">
+
+    <!-- Menú -->
+    <div class="collapse navbar-collapse" id="opciones">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="../index.html">INICIO</a></li>
+        <li class="nav-item"><a class="nav-link" href="informacion.html">INFORMACION</a></li>
+        <li class="nav-item"><a class="nav-link" href="consejos.html">CONSEJOS</a></li>
+        <li class="nav-item"><a class="nav-link" href="#header">GALERIA</a></li>
+        <li class="nav-item"><a class="nav-link" href="contactos.html">CONTACTOS</a></li>
+      </ul>
+    </div>
+
+    <!-- Logo -->
+    <div class="d-none d-lg-block ms-auto">
+      <img src="/images/index/Logo.png" alt="Logo" class="img__nav ms-3">
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#opciones" aria-controls="opciones" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+  </div>
+</nav>
+
+<!-- Inicio -->
+
+<section class="galeria">
+  <h2>GALERIA</h2>
+  <p class="intro">Podras ver con tus propios ojos los terribles efectos que tiene el mal tratar a nuestro planeta, asi como veras lo hermoso que se veria si lo cuidaramos de verdad.</p>
+  <div class="separador"></div>
+  </section>
+
+<!-- Primer carousel -->
+
+  <section class="first__carousel">
+    <h2>BOSQUE Y AGUA</h2>
+    <p>Se puede ver la diferencia que hay entre un bosque y un rio sin contaminar por los humanos y uno que fue maltratado por los mismos</p>
+  </section>
+
+    <div id="carouselExampleFade" class="carousel slide carousel-fade galeria__carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="/images/Galeria/Bosque_basura.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/images/Galeria/Bosque_montaña.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/images/Galeria/Rio_contaminado.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/images/Galeria/Rio_no_contaminado.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<div class="separador"></div>
+
+<!-- Segundo carousel -->
+
+  <section class="first__carousel">
+    <h2>MEDIOAMBIENTE</h2>
+    <p>Los humanos con nuestras acciones tambien perjudicamos al planeta tierra, asi como a su ecosistema, medioabiente, naturaleza, etc. En estas imagenes se puede ver el efecto de nuestras acciones.</p>
+  </section>
+
+    <div id="carouselExampleFade2" class="carousel slide carousel-fade galeria__carousel__2">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="/images/Galeria/Medioambiente_contaminado.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/images/Galeria/Medioambiente_sin_contaminar.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/images/Galeria/Ecosistema_contaminado.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/images/Galeria/Medioambiente_sin_contaminar.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade2" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade2" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<div class="separador"></div>
+
+<section class="reflexion">
+    <h2>Huella Humana en la Naturaleza</h2>
+    <p class="intro">La intervención humana en el medioambiente ha transformado profundamente los ecosistemas. Si bien ha permitido el desarrollo de sociedades modernas, también ha generado contaminación, deforestación y pérdida de biodiversidad. Recordar que cada acción deja una huella nos invita a repensar nuestros hábitos y asumir la responsabilidad de cuidar el planeta para las generaciones futuras.</p>
+</section>
+
+<div class="separador"></div>
+
+<footer>
+  <p>© 2025 Cuidemos el Planeta 🌍</p>
+  <p>
+    <a href="#reciclar">Reciclar</a> | 
+    <a href="#plantar">Plantar</a> | 
+    <a href="#agua">Cuidar el agua</a>
+  </p>
+  <p>🕿 11 1234-5679 | ✉ contacto@cuidemos.com</p>
+</footer>
+
+<!-- Script -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
 </body>
 </html>
