@@ -1,11 +1,186 @@
-<!DOCTYPE html>
-<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contactos - Save The Planet</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="icon" href="/images/index/ico.ico">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+
+    <!-- Header -->
+  
+<header class="container-fluid header" id="header">
+  <h1>BIENVENIDO</h1>
+  <img src="/images/index/Logo.png" alt="" class="img__inicial">
+  <h2>¡NOS ALEGRA QUE QUIERAS AYUDAR DE UNA MEJOR MANERA!</h2>
+</header>
+
+<!-- Nav -->
+
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+  <div class="container-fluid">
+
+    <!-- Menú -->
+    <div class="collapse navbar-collapse" id="opciones">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="../index.html">INICIO</a></li>
+        <li class="nav-item"><a class="nav-link" href="informacion.html">INFORMACION</a></li>
+        <li class="nav-item"><a class="nav-link" href="consejos.html">CONSEJOS</a></li>
+        <li class="nav-item"><a class="nav-link" href="galeria.html">GALERIA</a></li>
+        <li class="nav-item"><a class="nav-link" href="#header">CONTACTOS</a></li>
+      </ul>
+    </div>
+
+    <!-- Logo -->
+    <div class="d-none d-lg-block ms-auto">
+      <img src="/images/index/Logo.png" alt="Logo" class="img__nav ms-3">
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#opciones" aria-controls="opciones" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+  </div>
+</nav>
+
+<section class="form-section container my-5">
+  <div class="row align-items-center">
     
+    <!-- Formulario -->
+    <div class="col-md-6">
+      <h2 class="mb-4">Compartínos tu consejo</h2>
+      <form>
+        <!-- Nombre -->
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre">
+        </div>
+
+        <!-- Apellido -->
+        <div class="mb-3">
+          <label for="apellido" class="form-label">Apellido</label>
+          <input type="text" class="form-control" id="apellido" placeholder="Escribe tu apellido">
+        </div>
+
+        <!-- País -->
+<div class="mb-3">
+  <label for="pais" class="form-label">País</label>
+  <select class="form-control" id="pais">
+    <option selected disabled>Selecciona tu país</option>
+    <option value="argentina">Argentina</option>
+    <option value="bolivia">Bolivia</option>
+    <option value="chile">Chile</option>
+    <option value="colombia">Colombia</option>
+    <option value="costa-rica">Costa Rica</option>
+    <option value="cuba">Cuba</option>
+    <option value="ecuador">Ecuador</option>
+    <option value="el-salvador">El Salvador</option>
+    <option value="espana">España</option>
+    <option value="guatemala">Guatemala</option>
+    <option value="honduras">Honduras</option>
+    <option value="mexico">México</option>
+    <option value="nicaragua">Nicaragua</option>
+    <option value="panama">Panamá</option>
+    <option value="paraguay">Paraguay</option>
+    <option value="peru">Perú</option>
+    <option value="puerto-rico">Puerto Rico</option>
+    <option value="republica-dominicana">República Dominicana</option>
+    <option value="uruguay">Uruguay</option>
+    <option value="venezuela">Venezuela</option>
+  </select>
+</div>
+
+        <!-- Consejo -->
+        <div class="mb-3">
+          <label for="consejo" class="form-label">Dinos un consejo para ayudar a mejorar el medioambiente</label>
+          <textarea class="form-control" id="consejo" rows="4" placeholder="Deja aquí tu consejo..."></textarea>
+        </div>
+
+        <!-- Número -->
+        <div class="mb-3">
+          <label for="celular" class="form-label">Número de celular</label>
+          <input type="tel" class="form-control" id="celular" placeholder="+54 9 11 1234 5678">
+        </div>
+
+        <!-- Botón -->
+        <button type="submit" class="btn btn-success w-100">Enviar</button>
+      </form>
+    </div>
+
+    <!-- Imagen -->
+    <div class="col-md-6 text-center img__form">
+      <img src="/images/Contactos/Img__Contactos.jpg" alt="Ayudar al medioambiente" class="img-fluid rounded shadow img__div">
+    </div>
+  </div>
+</section>
+
+<div class="separador"></div>
+
+<!-- Opinión sobre la página -->
+<section class="feedback-section container my-5">
+  <div class="row justify-content-center text-center">
+    <div class="col-md-8">
+      <h3 id="feedback-title" class="mb-3">¿Te gustó la página?</h3>
+
+      <!-- Botones iniciales -->
+      <div id="feedback-options" class="btn-group" role="group" aria-label="Feedback">
+        <button id="likeBtn" class="btn btn-outline-success">Sí 👍</button>
+        <button id="dislikeBtn" class="btn btn-outline-danger">No 👎</button>
+      </div>
+
+      <!-- Mensaje de agradecimiento -->
+      <div id="thankYouMsg" class="mt-3 d-none">
+        <p class="text-success fw-bold">
+          ¡Muchísimas gracias! Nos alegra que te haya gustado.
+        </p>
+      </div>
+
+      <!-- Formulario si no le gustó -->
+      <div id="dislikeForm" class="mt-3 d-none">
+        <p class="text-danger fw-bold">Oh. Es una pena. Cuéntanos por qué:</p>
+        <textarea class="form-control mb-3" rows="3" placeholder="Escribe tu comentario..."></textarea>
+        <button class="btn btn-success">Enviar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="separador"></div>
+
+<footer>
+  <p>© 2025 Cuidemos el Planeta 🌍</p>
+  <p>
+    <a href="#reciclar">Reciclar</a> | 
+    <a href="#plantar">Plantar</a> | 
+    <a href="#agua">Cuidar el agua</a>
+  </p>
+  <p>🕿 11 1234-5679 | ✉ contacto@cuidemos.com</p>
+</footer>
+
+<!-- Scripts -->
+
+<script>
+  const likeBtn = document.getElementById("likeBtn");
+  const dislikeBtn = document.getElementById("dislikeBtn");
+  const feedbackOptions = document.getElementById("feedback-options");
+  const thankYouMsg = document.getElementById("thankYouMsg");
+  const dislikeForm = document.getElementById("dislikeForm");
+
+  likeBtn.addEventListener("click", () => {
+    feedbackOptions.classList.add("d-none"); // Oculta botones
+    thankYouMsg.classList.remove("d-none");  // Muestra agradecimiento
+  });
+
+  dislikeBtn.addEventListener("click", () => {
+    feedbackOptions.classList.add("d-none"); // Oculta botones
+    dislikeForm.classList.remove("d-none");  // Muestra textarea
+  });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
 </body>
 </html>
