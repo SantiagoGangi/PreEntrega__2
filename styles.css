@@ -4,6 +4,8 @@
     box-sizing: border-box;
 }
 
+/* Header */
+
 header {
     display: flex;
     flex-direction: column;
@@ -19,7 +21,7 @@ header {
     color: white;
 }
 
-header::before{ /* Capa invisible para oscurecer la imagen */
+header::before { /* Capa invisible para oscurecer la imagen */
     content: ""; /* Bloque invisible */
     position: absolute; /* Estiro para cubrir el header */
     top: 0;
@@ -41,28 +43,27 @@ header .img__inicial {
 }
 
 /* NAV */
+
 /* Navbar general */
+
 .custom-navbar {
-  background-color: #4E5D4E;       /* verde */
+  background-color: #4E5D4E; /* verde */
 }
 
-/* Links */
 .custom-navbar .nav-link {
-  color: white !important;        /* siempre blanco */
+  color: white !important; /* siempre blanco */
   font-weight: bold;
 }
 
-/* Hover */
 .custom-navbar .nav-link:hover {
-  color: #90EE90 !important;      /* dorado */
-  background-color: rgba(255, 255, 255, 0.1);
+  color: #90EE90 !important; /* Verdesito */
+  background-color: rgba(255, 255, 255, 0.1); /* Sombra */
   border-radius: 5px;
   font-weight: bold;
 }
 
-/* Active (click y selección) */
 .custom-navbar .nav-link:active {
-  color: #6aaa6a !important;      /* verde clarito */
+  color: #6aaa6a !important; /* Color al presionar */
   font-weight: bold;
 }
 
@@ -73,26 +74,26 @@ header .img__inicial {
 
 /* HERO */
 
-.hero{
+.hero {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-section .img__hero{
+section .img__hero {
     margin-top: 15px;
     margin-bottom: 10px;
     height: 300px;
 }
 
-.hero p{
+.hero p {
     font-size: 30px;
     font-weight: 600;
     text-align: center;
 }
 
-.hero button{
+.hero button {
     background-color: #4CAF50;
     color: white;
     border-radius: 5px;
@@ -103,22 +104,22 @@ section .img__hero{
     font-size: 24px;
 }
 
-.button__hero:hover{
+.button__hero:hover {
     background-color: #3a943d;
 }
 
-.button__hero:active{
+.button__hero:active {
     background-color: #327c36;
 }
 
-.hero button a{
+.hero button a {
   color: white;
   text-decoration: none;
 }
 
 /* Section__1 */
 
-.section__1{
+.section__1 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     justify-items: center;
@@ -126,34 +127,34 @@ section .img__hero{
     margin-top: 40px;
 }
 
-.section__1 p{
+.section__1 p {
     font-size: 1.5rem;
     text-align: center;
     font-weight: 500;
     margin-top: 20px;
 }
 
-.section__1 img{
+.section__1 img {
     height: 250px;
 }
 
 /* Carousel */
 
-.carousel{
-    display: none;
+.carousel {
+    display: none; /* No se ve por defecto en la pantalla */
 }
 
 /* Section 2 */
 
-.section__2{
+.section__2 {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
     gap: 20px;
-    flex-wrap: wrap;
+    flex-wrap: wrap; /* Se mueven a una nueva linea si no entran en la pantalla */
 }
 
-.section__2 .card__1{
+.section__2 .card__1 {
     background: #4caf50;
     color: white;
     padding: 20px;
@@ -162,7 +163,7 @@ section .img__hero{
     height: 300px;
     margin: 20px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Pequeña animacion que mueve el objeto en el eje Y */
 }
 
 .card-title {
@@ -176,28 +177,28 @@ section .img__hero{
 }
 
 .card__1:hover {
-    transform: translateY(-8px);
+    transform: translateY(-8px); /* Pequeña animacion que mueve el objeto en el eje Y */
     box-shadow: 0 8px 16px rgba(0,0,0,0.3);
 }
 
 
-.section__2 .img__2{
+.section__2 .img__2 {
     max-width: 300px;
     height: 300px;
     margin: 20px;
     border-radius: 20px;
     box-shadow: 0 6px 20px rgba(0,0,0,0.2);
-    transition: transform 0.3s ease;
+    transition: transform 0.3s ease; /* Pequeña animacion que hace que la escala del elemento cambie */
 }
 
 .img__2:hover {
-transform: scale(1.05);
+transform: scale(1.05); /* Pequeña animacion que hace que la escala del elemento cambie */
 }
 
 /* Footer */
 
 footer {
-  background: #2e7d32;  /* verde natural */
+  background: #2e7d32; 
   color: white;
   padding: 10px 20px;
   text-align: center;
@@ -206,7 +207,7 @@ footer {
 }
 
 footer a {
-  color: #a5d6a7; /* verde claro */
+  color: #a5d6a7;
   text-decoration: none;
   margin: 0 10px;
 }
@@ -215,15 +216,18 @@ footer a:hover {
   color: #ffffff;
 }
 
-/* Separador de partes */
+/* Separador de secciones */
 
 .separador {
   width: 100px;
   height: 3px;
   margin: 30px auto;
   border-radius: 2px;
-  background: linear-gradient(to right, #66bb6a, #43a047);
+  background: linear-gradient(to right, #66bb6a, #43a047); /* Estilo basico que cambia de un color de verde mas claro a mas oscuro, hacia la derecha. */
 }
+
+/* ------ Cambio de pagina ------ */
+
 
 /* Pages: INFORMACIÓN */
 
@@ -245,6 +249,8 @@ footer a:hover {
   font-size: 1.1rem;
   color: #333;
 }
+
+/* Cartas de información */
 
 .info-cards {
   display: grid;
@@ -295,6 +301,7 @@ footer a:hover {
   margin-top: 40px;
 }
 
+/* Boton de información */
 
 .button__inf {
     background-color: #4CAF50;
@@ -311,11 +318,11 @@ footer a:hover {
   background-color: #3a943d;
 }
 
-.button__inf:active{
+.button__inf:active {
     background-color: #327c36;
 }
 
-
+/* ------ Cambio de pagina ------ */
 
 /* Pages: Consejos */
 
@@ -338,13 +345,15 @@ footer a:hover {
   color: #333;
 }
 
-.info-cards{
+/* Cartas de información */
+
+.info-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 30px;
 }
 
-.red__card{
+.red__card { /* Cartas de cosas que estan mal */
   background: #c0392b;
   border-radius: 12px;
   padding: 25px;
@@ -374,7 +383,7 @@ footer a:hover {
   line-height: 1.5;
 }
 
-.green__card{
+.green__card { /* Cartas de cosas que estan bien */
   background: #27ae60;
   border-radius: 12px;
   padding: 25px;
@@ -412,12 +421,15 @@ footer a:hover {
   margin-top: 40px;
 }
 
+/* Iconos */
+
 i {
   font-size: 2.5rem; 
   color: white; 
   margin-top: 10px;
 }
 
+/* ------ Cambio de pagina ------ */
 
 /* Pages: Galeria */
 
@@ -440,7 +452,7 @@ i {
   color: #333;
 }
 
-/* Section 1 */
+/* Section__1 */
 
 .first__carousel {
   text-align: center;
@@ -510,17 +522,19 @@ i {
   color: #333;
 }
 
+/* ------ Cambio de pagina ------ */
+
 /* Pages : Contacto */
 
 .form-section {
-  background-color: #f5f9f6; /* tono suave ecológico */
+  background-color: #f5f9f6;
   padding: 2rem;
   border-radius: 15px;
   box-shadow: 0 4px 15px rgba(0,0,0,0.1);
 }
 
 .form-section h2 {
-  color: #2e7d32; /* verde ecológico */
+  color: #2e7d32;
   font-weight: bold;
 }
 
@@ -555,6 +569,8 @@ i {
   background-color: #256428;
 }
 
+/* Feedback */
+
 .feedback-section {
   background-color: #f5f9f6;
   padding: 2rem;
@@ -576,7 +592,7 @@ i {
   animation: fadeIn 0.6s ease-in-out;
 }
 
-@keyframes fadeIn {
+@keyframes fadeIn { /* Aparece con una suave animación */
   from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: translateY(0); }
 }
@@ -585,25 +601,25 @@ i {
 
 /* Medias */
 
-@media (max-width: 800px) {
+@media (max-width: 800px) { /* Pantallas menores a 800 px */
 
-    .section__1{
-        display: none;
+    .section__1 {
+        display: none; /* Desaparezco la seccion 1 */
     }
 
-    .index__carousel{
-        display: block;
+    .index__carousel {
+        display: block; /* Aparezco el carousel */
         border-bottom: 1px solid slategray;
     }
 
-    .index__carousel p{
+    .index__carousel p {
         color: black;
         font-size: 30px;
         font-weight: 500;
         text-decoration: underline;
     }
 
-    .index__carousel img{
+    .index__carousel img {
         max-width: 90%;
         height: 600px;
         margin: 20 auto; /* Centro el contenido y le agrego 20px de margen superior e inferior */
@@ -622,13 +638,13 @@ i {
     }
 
     .carousel-indicators [data-bs-target] {
-        background-color: #4E5D4E; /* verde oscuro */
+        background-color: #4E5D4E;
         width: 12px;
         height: 12px;
         border-radius: 50%;
     }
-
-    .card {
+ 
+    .card { /* Le pongo a todas las cartas el borde como predeterminado */
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
   }
 
@@ -651,13 +667,8 @@ i {
   }
 }
 
-@media (max-width: 766px) {
+@media (max-width: 766px) { /* Le agrego espaciado entre la imagen y el boton */
   .img__form img {
     margin-top: 20px;
   }
 }
-
-
-
-
-
